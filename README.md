@@ -162,7 +162,7 @@ For local development:
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/kaushikmeet/hotel-offer-orchestrator.git
 cd hotel-offer-orchestrator
 ```
 
